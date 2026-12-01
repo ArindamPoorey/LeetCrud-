@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0067-add-binary) |
+| [0263-ugly-number](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0263-ugly-number) |
 | [0412-fizz-buzz](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ArindamPoorey/LeetCrud-/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/ArindamPoorey/LeetCrud-/tree/master/2235-add-two-integers) |
