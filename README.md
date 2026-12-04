@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0344-reverse-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ArindamPoorey/LeetCrud-/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ArindamPoorey/LeetCrud-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0709-to-lower-case) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ArindamPoorey/LeetCrud-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/ArindamPoorey/LeetCrud-/tree/master/2351-first-letter-to-appear-twice) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ArindamPoorey/LeetCrud-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
