@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0344-reverse-string) |
+| [0876-middle-of-the-linked-list](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ArindamPoorey/LeetCrud-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ArindamPoorey/LeetCrud-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0206-reverse-linked-list](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0234-palindrome-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
