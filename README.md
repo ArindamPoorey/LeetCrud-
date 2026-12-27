@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ArindamPoorey/LeetCrud-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/ArindamPoorey/LeetCrud-/tree/master/2351-first-letter-to-appear-twice) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ArindamPoorey/LeetCrud-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/ArindamPoorey/LeetCrud-/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -123,11 +124,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/ArindamPoorey/LeetCrud-/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/ArindamPoorey/LeetCrud-/tree/master/2235-add-two-integers) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ArindamPoorey/LeetCrud-/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/ArindamPoorey/LeetCrud-/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/ArindamPoorey/LeetCrud-/tree/master/0412-fizz-buzz) |
+| [3894-traffic-signal-color](https://github.com/ArindamPoorey/LeetCrud-/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
